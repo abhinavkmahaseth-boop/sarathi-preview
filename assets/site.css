@@ -873,3 +873,93 @@ small, .tag, .brand small, .shot .sub { font-size: 13px; } .pill { font-size: 12
 #businessCheck .input { font-size: 16px; max-width: 100%; }
 .check-choice { display: flex; gap: 10px; align-items: baseline; padding-block: 8px; font-weight: 400; cursor: pointer; }
 .check-choice input { flex: none; accent-color: var(--primary); }
+
+/* Jade Blueprint */
+:root {
+  --serif: var(--ui); --wrap: 1260px; --radius: 4px;
+  --bg:#f6fbf7; --sunk:#f1f9f4; --ink:#042d20; --ink-2:#243e34;
+  --primary:#005631; --primary-hover:#003820; --primary-soft:#e1f9eb;
+  --deep:#043e2b; --saffron:#ff825b; --saffron-ink:#181b12;
+  --mint:#e5fbea; --forest:#02432c; --orange:#ff542d;
+}
+h1,h2,h3,.brand b {font-weight:700;letter-spacing:-.035em}
+.site-head {background:var(--mint);border:0}
+.site-head .wrap,.jade .wrap,.jade-tools .wrap {width:min(1380px,94%)}
+.site-head .brand b {font-size:clamp(27px,2.65vw,40px);line-height:1;letter-spacing:-.05em}
+.brand small {font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.26em;color:inherit}
+.brand svg {color:#062e1e}
+.site-head .brand svg {height:48px;width:36px}
+.brand>span {padding-left:13px;border-left:1px solid}
+.site-head .btn,.btn,.check-links a,.qcard,.rescard,.tool,.plan,.grp,.journey,.agenda,.phead .deskcard {border-radius:4px}
+.nav-cta .btn {border:1.5px solid currentColor;border-radius:0}
+@media(min-width:1021px){
+  .site-head .wrap {height:78px}
+  .nav {gap:clamp(1px,1vw,22px)}
+  .nav a {font-size:clamp(15px,1.25vw,19px)}
+  .nav-cta {border-left:1px solid;padding-left:1.7vw}
+  html {scroll-padding-top:86px}
+}
+.jade {background:var(--mint);color:#042e20;overflow:hidden}
+.jade .wrap {position:relative;display:flex;align-items:center;min-height:min(43.5vw,640px)}
+.jade-copy {position:relative;z-index:1;width:53%;padding:3.6vw 0 5vw}
+.jade-label {font-size:clamp(12px,1.28vw,19px);font-weight:700;letter-spacing:.2em;text-transform:uppercase}
+.jade h1 {font-size:clamp(36px,5.05vw,74px);line-height:1.05;letter-spacing:-.055em;color:inherit;margin:.35em 0 .42em;text-wrap:initial}
+.jade h1 span {color:var(--orange)}
+.jade p {font-size:clamp(17px,1.69vw,25px);max-width:83%;line-height:1.35;margin:0}
+.jade-actions,.jade-title {display:flex;align-items:center;justify-content:space-between}
+.jade-actions {gap:clamp(16px,2.7vw,44px);justify-content:flex-start;margin-top:clamp(24px,2.8vw,44px);font-size:clamp(16px,1.7vw,25px);flex-wrap:wrap}
+.jade-actions a,.jade-title a {color:inherit;text-underline-offset:6px;font-weight:500}
+.jade-actions a:first-child {background:var(--forest);color:#fff;padding:.47em 1.25em;text-decoration:none;font-weight:700}
+.jade-actions a:hover,.jade-title a:hover {text-decoration:underline}
+.jade-actions a:first-child:hover {background:#002d1c;text-decoration:none}
+.jade a:focus-visible {outline-color:var(--forest)}
+/* Show only the architectural illustration within the 1536 × 1024 concept sheet.
+   The drawing occupies x=600..1536 and y=76..746. */
+.jade-art {
+  position:absolute;right:-3.2%;bottom:0;width:65%;aspect-ratio:936/670;
+  background:url(/sarathi-preview/assets/jade.webp) right 21.469% / 164.10256% 152.83582% no-repeat;
+  clip-path:polygon(0 0,100% 0,100% 100%,0 100%,0 83%,6% 77%,6% 69%,8.5% 66%,8.5% 59%,11% 53%,18% 49%,18% 28%,12% 28%,12% 19%,0 19%);
+  mask-image:linear-gradient(to right,transparent,#000 2.2%,#000 98%,transparent);
+}
+.jade-tools {background:var(--forest);color:#fff;padding:clamp(20px,2vw,34px) 0 clamp(30px,3.2vw,54px)}
+.jade-title h2 {font-size:clamp(27px,3vw,46px);color:white}
+.jade-title a {font-size:clamp(16px,1.65vw,24px)}
+.check-links svg {width:42px;flex:none}
+.check-links a>span {flex:1}
+.check-links a>span span {display:inline-block;transition:transform .18s}
+.check-links a:hover>span span {transform:translateX(4px)}
+.jade-tools .check-links {margin:clamp(24px,2.8vw,46px) 0 0;gap:0}
+.jade-tools .check-links a {background:none;color:white;border:0;border-radius:0;padding:0 3vw;gap:clamp(12px,1.8vw,30px);font-size:clamp(18px,2vw,30px);line-height:1.18;letter-spacing:-.025em;font-weight:700}
+.jade-tools .check-links a:first-child {padding-left:0}
+.jade-tools .check-links a:last-child {padding-right:0}
+.jade-tools .check-links a+a {border-left:1px solid #b9e3cd}
+.jade-tools .check-links svg {width:clamp(58px,7vw,106px)}
+.jade-tools a:focus-visible {outline-color:white}
+.jade-tools .check-links a:hover {color:#aefad1}
+.welcome {background:var(--surface);color:var(--ink);padding-block:48px}
+.welcome-copy>p,.welcome .shortcuts a,.welcome .shortcuts a:hover {color:var(--ink-2)}
+.welcome .finder {border:1px solid var(--line-2);border-radius:4px}
+.welcome-copy a:focus-visible {outline-color:var(--primary)}
+.phead,.deep {background-color:var(--forest);background-image:linear-gradient(90deg,#b1ffcb0a 1px,transparent 1px),linear-gradient(#b1ffcb0a 1px,transparent 1px);background-size:36px 36px}
+.phead h1:after {content:"";display:block;width:48px;height:4px;background:var(--orange);margin-top:20px}
+@media(max-width:800px){
+  .jade .wrap {display:block;width:min(92%,580px)}
+  .jade-copy {width:100%;padding:30px 0 0}
+  .jade h1 {font-size:min(9.4vw,58px);margin:.45em 0}
+  .jade p {max-width:100%;font-size:clamp(16px,4.1vw,20px)}
+  .jade-art {position:relative;width:96%;right:auto;margin:12px auto 0}
+  .jade-actions {font-size:clamp(14px,4.2vw,20px);gap:5%;row-gap:12px}
+  .jade-actions a:first-child {padding:.6em .85em}
+  .jade-tools .wrap {width:91%}
+  .jade-title h2 {font-size:clamp(21px,5.9vw,32px)}
+  .jade-title a {font-size:14px}
+  .jade-tools .check-links {margin-top:14px}
+  .jade-tools .check-links a {padding:14px 0;gap:18px}
+  .jade-tools .check-links a+a {border-left:none;border-top:1px solid #ffffff44}
+  .jade-tools .check-links svg {width:46px}
+  .jade-tools .check-links a>span span {float:right}
+  .jade-tools {padding:24px 0 12px}
+  .site-head .wrap {width:92%}
+  .site-head .brand svg {height:39px;width:30px}
+  .brand small {font-size:9px}
+}
